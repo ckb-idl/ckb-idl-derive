@@ -10,7 +10,7 @@ readme = "README.md"
 [dependencies]
 ckb-idl-types = { version = "0.1.0", path = "../ckb-idl-types" }
 serde_json = "1"
-serde_json_canonicalizer = "0.3.2"
+serde_json_canonicalizer = "0.4.1"
 
 [dev-dependencies]
 ckb-idl-derive = { version = "0.1.0", path = ".." }
